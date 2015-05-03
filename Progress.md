@@ -7,6 +7,6 @@ _29.4. 2015_ Second team meeting, role division, brainstorming, basic concept.
 
 
 **Assignments:**       
-_20.4. 2015 - 29.4.2015_
+_23.4. 2015 - 27.4.2015_
 
 Creating the backbone of the project, preparing the specific environments for individual tasks, basic wiki pages for progress and project information
