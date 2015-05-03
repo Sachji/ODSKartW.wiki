@@ -1,5 +1,12 @@
 # Introduction
 Project progress by date
 
-**20.4. 2015** First team meeting and consultations         
-**29.4. 2015** Second team meeting, role division, brainstorming, basic concept.
+**Team history**              
+_20.4. 2015_ First team meeting and consultations         
+_29.4. 2015_ Second team meeting, role division, brainstorming, basic concept.
+
+
+**Assignments:**       
+_30.4. 2015 - 4.5.2015_
+
+Creating the backbone of the project, preparing the specific environments for individual tasks, basic wiki pages for progress and project information
