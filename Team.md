@@ -1,6 +1,8 @@
 # Introduction
 Basic team information and role division
 
+
+
 ## Team roles
 
 **Ondřej Skýba** - _409915_ - leader, work allocation and revision, backend/frontend programming  
