@@ -1,5 +1,5 @@
 # Introduction   
-Documentation of the project concept specified by the class diagram
+Documentation of the project concept functionality
 
 **Movie**  
 _public Movie(String name)_ - constructor for a new Movie specified by a name     
