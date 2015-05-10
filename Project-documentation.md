@@ -23,6 +23,7 @@ _Luděk Bártek_
 _Tomáš Pitner_   
 
 **Task:**   
+
 _Studenti navrhnou a implementují webovou aplikaci na platformě Java EE, která umožní správu médií s videoobsahem. Jako zdroj dat bude použit sešít ve formátu ODF, který dodá zadavatel._   
 
 * _přidání média do kategorie_
@@ -34,7 +35,23 @@ _Studenti navrhnou a implementují webovou aplikaci na platformě Java EE, kter�
    
 _Výsledná aplikace bude dodána nasazená v JSP/Servlet kontejneru Jetty._
 
-**Used project environment:**   
-Netbeans 7
+**Used project environments:**   
+
+_Netbeans_
+_Visual Paradigm_
 
 **Libraries:**   
+  
+_junit_    
+_jopendocument_    
+_jstl_    
+_tiles_    
+
+**Use-case diagram:**   
+
+![Use-case diagram](http://i61.tinypic.com/552cs0.png)
+
+
+**Class diagram:**
+![Class diagram](http://i59.tinypic.com/2ijgkeo.png)
+
