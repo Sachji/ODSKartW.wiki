@@ -13,4 +13,4 @@ Creating the backbone of the project, preparing the specific environments for in
 
 _29.4. 2015 - 5.5.2015_
 
-Project concept, creation of use-case and class diagrams for the concept, work on both frontend and backend tasks, more wiki pages for project documentation, 
+Project concept, creation of use-case and class diagrams for the concept, work on both frontend and backend tasks, more wiki pages for project documentation.  
