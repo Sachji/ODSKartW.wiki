@@ -37,8 +37,8 @@ _Výsledná aplikace bude dodána nasazená v JSP/Servlet kontejneru Jetty._
 
 **Used project environments:**   
 
-_Netbeans_
-_Visual Paradigm_
+_Netbeans_  
+_Visual Paradigm_  
 
 **Libraries:**   
   
