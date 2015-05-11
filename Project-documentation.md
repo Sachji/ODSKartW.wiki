@@ -37,15 +37,15 @@ _Výsledná aplikace bude dodána nasazená v JSP/Servlet kontejneru Jetty._
 
 **Used project environments:**   
 
-_Netbeans_  
+_NetBeans_  
 _Visual Paradigm_  
 
 **Libraries:**   
   
-_junit_    
-_jopendocument_    
-_jstl_    
-_tiles_    
+_jUnit 4.10_    
+_jOpenDocument 1.3_    
+_JSTL 1.2_    
+_Tiles 3.0.5_    
 
 
 ### Basic concept
