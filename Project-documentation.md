@@ -47,6 +47,11 @@ _jOpenDocument 1.3_
 _JSTL 1.2_    
 _Tiles 3.0.5_    
 
+**Documentation tools:**   
+  
+_Docbook stylesheets_    
+_tk XSLTPROC_    
+_JavaDoc_    
 
 ### Basic concept
 
